@@ -1,0 +1,30 @@
+:root {
+    --ayur-dark: #1b4332;
+    --ayur-green: #2d6a4f;
+    --ayur-light: #f8fdf9;
+}
+
+body {
+    background-color: var(--ayur-light);
+}
+
+.navbar {
+    background-color: var(--ayur-dark) !important;
+}
+
+.card {
+    transition: transform 0.3s;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.btn-ayur {
+    background-color: var(--ayur-green);
+    color: white;
+    border-radius: 25px;
+    padding: 10px 25px;
+}

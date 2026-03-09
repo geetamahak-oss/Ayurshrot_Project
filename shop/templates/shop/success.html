@@ -1,0 +1,35 @@
+{% extends 'shop/base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center mt-5">
+        <div class="card shadow-lg border-0 p-5 rounded-4 bg-white">
+            <div class="mb-4">
+                <h1 class="display-3 text-success">✅</h1>
+                <h2 class="fw-bold text-success">ऑर्डर सफल रहा!</h2>
+            </div>
+            
+            <p class="lead mb-4">नमस्ते <strong>{{ order.first_name }}</strong>, आपका आयुर्वेदिक उत्पाद का ऑर्डर हमें मिल गया है।</p>
+            
+            <div class="alert alert-success py-3 rounded-pill d-inline-block px-5">
+                <h5 class="mb-0">आपकी Tracking ID: <strong>{{ order.tracking_id }}</strong></h5>
+            </div>
+
+            <div class="mt-4">
+                <p class="text-muted small">हमने आपकी जानकारी <strong>{{ order.email }}</strong> पर भेज दी है। लखनऊ के पते पर जल्द ही डिलीवरी होगी।</p>
+                <hr class="w-25 mx-auto">
+                <a href="/" class="btn btn-outline-success px-4 rounded-pill me-2">वापस होम पर जाएँ</a>
+                <a href="/track/" class="btn btn-success px-4 rounded-pill shadow-sm">अभी ट्रैक करें</a>
+            </div>
+
+            <div class="mt-5">
+                <p class="mb-2">जल्दी कंफर्मेशन के लिए हमें WhatsApp करें:</p>
+                <a href="https://wa.me/919580764917?text=Hello%20Ayurshrot,%20mera%20Order%20ID%20{{ order.tracking_id }}%20hai." 
+                   target="_blank" class="btn btn-dark btn-lg rounded-pill px-5 shadow">
+                   💬 WhatsApp पर कंफर्म करें
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
